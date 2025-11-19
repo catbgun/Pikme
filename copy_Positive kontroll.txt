@@ -1,0 +1,50 @@
+Parameter_id	Parameter_casnr	dtxsid	Parameter_navn	Class	selected for structural similarity	GC/LC?	ESI POS/NEG	LLE ESI posve	LLE ESI negve	HLB ESI posve	HLB ESI negve	WAX ESI posve	WAX ESI negve			193927 +ve	193927 -ve	193930 +ve	193930 -ve	193933 +ve	193933 -ve
+DPGUAN	102-06-7	DTXSID3025178	1,3-Diphenylguanidine	Tyre-wear	yes (done)	LC	POS	Big	Small	No	No	Small	Big			Big	Big	Big	Small	Big	Big
+PARACET	103-90-2	DTXSID2020006	Paracetamol (legemiddel)	Legemiddel	yes (done)	LC	POS	Small	Small	Big	Small	Big	No			No	No	No	No	No	No
+4HBP	1137-42-4	DTXSID5036684	4-Hydroksybenzofenon			GC															
+TPHP	115-86-6	DTXSID1021952	Trifenylfosfat (TPhP)	Phosphat		GC															
+HOMO	118-56-9	DTXSID1026241	Homosalat	UV		GC															
+HHCB	1222-05-5	DTXSID8027373	Galaksolid	Fragrance		GC															
+BZHP	122-40-7	DTXSID8029157	Jasminal	Fragrance		GC															
+TBP	126-73-8	DTXSID3021986	Tributylfosfat (TBP)	Phosphat		LC, GC	POS	Small	No	Small	No	No	No			No	Big	No	Big	No	Big
+MBP	131-70-4	DTXSID4040002	Monobutylftalate	Phthalate		GC															
+TCPP	13674-84-5	DTXSID5026259	Tri(1-klor-2-propyl) fosfat	Phosphat	yes (done)	LC	POS	Small	No	Small	No	Small	No			Big	No	Big	No	Big	No
+	138402-11-6	DTXSID0022725	Irbesartan (legemiddel)	Legemiddel		LC	POS	Small	No	No	No	Small	Small			No	No	No	No	No	No
+AKHT	1506-02-1	"DTXSID501015522 [21145-77-7] is Preferred CASRN for this chemical; DTXSID7041544Record was reviewed with Common Chemistry."	Aketyl heksametyl tetralin	Tonalide		GC															
+PFOS	1763-23-1	DTXSID3031864	Perfluoroktansulfonsyre (PFOS)	PFAS		LC	NEG	No	Small	No	No	No	Small			No	No	No	No	No	Big
+EHTBB	183658-27-7	DTXSID9052686	2-etylheksyl 2,3,4,5-tetrabrombenzoat			GC															
+MEP	2306-33-4	DTXSID3052696	Monoetylftalat	Phthalate	yes (done)	LC	NEG	No	Small	No	Big	No	Big			No	Big	No	No	No	No
+UV328	25973-55-1	DTXSID2027886	2-(2H-Benzotriazol-2-yl)-4,6-ditertpentylfenol (UV-328)	UV		GC															
+4M-BTA	29385-43-1 changed to 29878-31-7	DTXSID0026171 changed to DTXSID50274037	4-metyl-1H-1,2,3-benzotriazol	Benzotriazole	yes (done)	LC	POS	Big	Small	Big	Big	Big	Big			No	Small	Small	Small	Small	Small
+CARB	298-46-4	DTXSID4022731	Carbamazepin (legemiddel)	Legemiddel	yes (done)	LC	POS	Big	No	Big	No	Big	No			No	No	No	No	No	No
+PFHXA	307-24-4	DTXSID3031862	Perfluorheksansyre (PFHxA)	PFAS		LC	NEG	No	Small	No	No	No	Small			No	Big	No	Small	No	Big
+UV329	3147-75-9	DTXSID9027522	Oktrizol (UV-329)	UV		GC															
+CB118	31508-00-6	DTXSID4032116	PCB118	POP		GC															
+PFOA	335-67-1	DTXSID8031865	Perfluoroktansyre (PFOA)	PFAS		LC	NEG	No	Small	No	No	No	Small			No	Big	No	Small	No	Big
+CB153	35065-27-1	DTXSID2032180	PCB153	POP		GC															
+CB138	35065-28-2	DTXSID8038300	PCB138	POP		GC															
+CB180	35065-29-3	DTXSID6038299	PCB180	POP		GC															
+CB52	35693-99-3	DTXSID3038305	PCB52	POP		GC															
+PFBA	375-22-4	DTXSID4059916	Perfluorbutansyre (PFBA)	PFAS		LC	NEG	No	Small	No	No	No	Small			No	No	No	No	No	No
+PFBS	375-73-5	DTXSID5030030	Perfluorbutansulfonsyre (PFBS)	PFAS		LC	NEG	No	Small	No	No	No	Big			No	No	No	No	No	Big
+CB101	37680-73-2	DTXSID8038304	PCB101	POP		GC															
+UV327	3864-99-1	DTXSID4038893	2,4-di-tert-butyl-6-(5-klor-2H-benzotriazol-2-yl)fenol (UV-327)	UV		GC															
+MEHP	4376-20-9	DTXSID2025680	(2-ethylheksyl)hydrogenftalate	Phthalate		LC	NEG	No	No	No	No	No	No	falsk negtativ?		No	No	No	No	No	No
+PERM	52645-53-1	DTXSID8022292	Permetrin	Legemiddel		GC															
+EHMC	5466-77-3	DTXSID1025302	Oktylmetoksycinnamat (EHMC)	UV		GC															
+SUK	56038-13-2	DTXSID1040245	Sukralose	Artifical sweetener		LC	NEG	No	No	No	No	No	Big			No	No	No	No	No	No
+62DPAP	57677-95-9	DTXSID50561590	6:2 diPAP	PFAS		LC	NEG	No	No	No	No	No	Small			No	Big	No	Small	No	Big
+OCTOC	6197-30-4	DTXSID9025299	Oktokrylen	UV		GC															
+DADMAC_C14	68105-02-2	DTXSID30987577	dimethylditetradecylammonium (DADMAC-C14)	QAC		LC	POS	No	No	No	No	No	No	falsk negtativ, eluted too late on LC		No	No	Big	No	Small	No
+DADMAC_C16	70755-47-4	DTXSID70904485	dihexadecyldimethylammonium (DADMAC-C16)	QAC		LC	POS	No	No	No	No	No	No	falsk negtativ, eluted too late on LC		No	No	Big	No	Small	No
+	71675-85-9	DTXSID5042613	Amisulpride (legemiddel)	Legemiddel		LC	POS	No	No	Small	No	Small	No			Small	No	No	No	No	No
+FEXO	83799-24-0	DTXSID00861411	Feksofenadin (legemiddel)	Legemiddel		LC	NEG	Small	No	No	No	Small	Small			No	No	No	No	No	No
+EHMCE	83834-59-7	DTXSID9047205	(E)-EHMC	UV		GC															
+CBZL	86-74-8	DTXSID4020248	Carbazol			GC															
+	93413-69-5	DTXSID6023737	Venlafaksin (legemiddel)	Legemiddel	yes (done)	LC	POS	Big	No	Big	No	Big	No			No	No	No	No	No	No
+																					
+							Count Small Peaks	4	9	3	1	4	6		Count Small Peaks	1	1	1	5	3	1
+							Count Big Peaks	3	0	3	2	3	5		Count Big Peaks	2	6	4	1	2	7
+							Count No Peaks	12	10	13	16	12	8		Count No Peaks	16	12	14	13	14	11
+																					
+							Count Total Features (Non-Target)	4496	3124	4284	2960	4422	3365		Count Total Features (Non-Target)	8447	7974	7042	5884	8036	7791
